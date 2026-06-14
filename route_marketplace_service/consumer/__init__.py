@@ -1,0 +1,1 @@
+"""RabbitMQ consumer + event handling."""

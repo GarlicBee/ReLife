@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pydantic
+pika
+pymongo[srv]
+dnspython
+certifi
+python-dotenv
+pytest
